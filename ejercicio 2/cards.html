@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cards de Proyectos</title>
+
+    <style>
+        /* ===== Selectores de etiqueta ===== */
+        h2 {
+            font-size: 1.4rem;
+            color: #222;
+        }
+
+        p {
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.4;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        /* ===== Contenedor principal ===== */
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+            background: yellow;
+        }
+
+        /* ===== Card ===== */
+        .card {
+            background: white;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        /* ===== Botones ===== */
+        .btn-box {
+            display: flex;
+            justify-content: center;
+            margin-top: 10px;
+        }
+
+        .btn {
+            text-decoration: none;
+            padding: 8px 12px;
+            background: #007bff;
+            color: white;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        /* ===== Selectores de ID ===== */
+
+        #codigoBtn {
+            background: EEF2B6;
+        }
+
+        /* ===== Responsive ===== */
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+            margin-top: 20px;
+        }
+
+        /* ===== Barra superior ===== */
+        #topBar {
+            text-align: center;            padding: 35px;
+            background: #222;
+            color: white;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #222;
+            color: white;
+            margin-top: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .card {
+                width: 100%;
+                max-width: 330px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header id="topBar">
+        Portafolio Personal.
+    </header>
+
+    <div class="container">
+
+        <!-- ===== Card 1 ===== -->
+        <div class="card">
+            <img src="proyecto.jpg" alt="Proyecto">
+            <div class="card-content">
+                <h2>Sistema de Gestión</h2>
+                <p>Proyecto que simula un sistema de gestión de ventas mediante clases como Cliente, Producto, Venta y Tienda.</p>
+
+                <ul>
+                    <li>PYTHON</li>
+                    <li>UML</li>
+                </ul>
+
+                <div class="btn-box">
+                    <a id="codigoBtn" class="btn" href="https://github.com/bry-arch/Unidad-3./blob/1ecd085a1c3ee19bc6bcba25332d967387b10c42/main.py"
+                    >Código</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ===== Card 2 ===== -->
+        <div class="card">
+            <img src="registro.jpg" alt="registro">
+            <div class="card-content">
+                <h2>Análisis de Datos</h2>
+                <p>Proyecto para el análisis de datos básicos, utilizando listas, conjuntos y el módulo collections.</p>
+
+                <ul>
+                    <li>DICCIONARIOS</li>
+                    <li>PYTHON</li>
+                </ul>
+
+                <div class="btn-box">
+                    <a id="codigoBtn" class="btn" href="https://github.com/bry-arch/2A.-Ejercicio.-Lista-diccionario-operadores-collections/blob/main/21.py"
+                    >Código</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2025 | Portafolio de Proyectos – Desarrollado por Bryan Serrano.
+    </footer>
+
+</body>
+</html>
